@@ -1,0 +1,22 @@
+{
+    "version": 4,
+    "configurePresets": [
+        {
+            "name": "ch32v003",
+            "displayName": "WCH CH32V003 (default)",
+            "description": "Configure the project to build for the CH32V003 MCU",
+            "generator": "Ninja",
+            "toolchainFile": "${sourceDir}/cmake/toolchain_ch32v003.cmake",
+            "binaryDir": "${sourceDir}/build_ch32v003",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "ch32v003",
+            "configurePreset": "ch32v003"
+        }
+    ]
+}
